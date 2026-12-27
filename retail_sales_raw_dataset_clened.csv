@@ -1,0 +1,501 @@
+﻿Order ID,Order Date,City,Product Category,Product Name,Quantity,Unit Price,Discount (%),Payment Mode,Promotion,Sales Amount
+ORD-1355,16/09/2025,Kolhapur,Clothing,Jacket,0,2339.18,20,Cash,Yes,105000
+ORD-1188,17/05/2025,Mumbai,Clothing,Shirt,2,1718.55,15,UPI,Yes,92000
+ORD-1298,05/08/2025,Ratnagiri,Beauty,Face Wash,5,424.59,15,Net Banking,No,85000
+ORD-1218,08/06/2025,Ratnagiri,Furniture,Stool,5,8368.37,5,UPI,No,41652.43
+ORD-1204,29/05/2025,Kolhapur,Furniture,Shelf,4,8089.19,0,Net Banking,Yes,39978.87
+ORD-1198,24/05/2025,Mumbai,Furniture,Stool,5,6124.38,0,Net Banking,Yes,35915.34
+ORD-1357,17/09/2025,Nashik,Furniture,Stool,4,8412.71,5,Net Banking,Yes,35601.93
+ORD-1110,21/03/2025,Nashik,Furniture,Stool,5,5599.66,5,Net Banking,Yes,34265.71
+ORD-1372,28/09/2025,Kolhapur,Furniture,Stool,5,7973.02,15,Cash,Yes,33567.57
+ORD-1088,05/03/2025,Nashik,Furniture,Chair,3,8654.96,5,Cash,Yes,30104.16
+ORD-1068,18/02/2025,Ratnagiri,Furniture,Stool,3,8975.39,0,Net Banking,Yes,29345.78
+ORD-1401,19/10/2025,Nashik,Furniture,Table,5,8435.14,5,Cash,No,27798.73
+ORD-1285,27/07/2025,Pune,Furniture,Table,4,8033.3,20,Cash,No,27384.25
+ORD-1245,27/06/2025,Kolhapur,Furniture,Chair,5,4830.48,0,Cash,No,25146.53
+ORD-1290,30/07/2025,Pune,Furniture,Chair,3,8655.68,0,Card,Yes,24747.07
+ORD-1051,06/02/2025,Kolhapur,Furniture,Stool,4,5149.36,0,Cash,Yes,24628.88
+ORD-1005,03/01/2025,Ratnagiri,Furniture,Stool,4,4573.78,0,Card,Yes,22638.43
+ORD-1328,27/08/2025,Kolhapur,Furniture,Shelf,3,8746.51,5,UPI,Yes,22550.58
+ORD-1109,20/03/2025,Nashik,Furniture,Table,4,6274.39,20,Cash,Yes,22507.83
+ORD-1283,25/07/2025,Ratnagiri,Electronics,Mouse,5,4927.25,20,Cash,Yes,22212.34
+ORD-1101,14/03/2025,Mumbai,Furniture,Stool,3,8694.65,15,UPI,No,21581.07
+ORD-1080,27/02/2025,Kolhapur,Furniture,Table,4,5967.42,15,UPI,No,20169.07
+ORD-1428,08/11/2025,Pune,Furniture,Shelf,4,7562.23,15,Card,Yes,19630.64
+ORD-1235,20/06/2025,Pune,Electronics,Speaker,4,4739.56,20,Card,No,19427.14
+ORD-1103,16/03/2025,Pune,Electronics,Keyboard,5,3849.92,15,UPI,No,18401.48
+ORD-1386,08/10/2025,Mumbai,Electronics,Speaker,5,4628.53,10,Cash,No,18356.11
+ORD-1488,22/12/2025,Kolhapur,Furniture,Stool,5,4615.87,15,UPI,No,18038.07
+ORD-1371,27/09/2025,Nashik,Furniture,Chair,3,6125.96,0,UPI,Yes,17839.24
+ORD-1387,09/10/2025,Mumbai,Furniture,Chair,2,8884.05,5,Card,Yes,17472.44
+ORD-1224,12/06/2025,Kolhapur,Furniture,Shelf,5,3770.87,10,Net Banking,Yes,17324.08
+ORD-1095,10/03/2025,Kolhapur,Furniture,Stool,4,3742.85,0,Net Banking,No,17273.53
+ORD-1340,05/09/2025,Pune,Furniture,Stool,3,8412.05,15,Cash,No,17263.57
+ORD-1264,11/07/2025,Pune,Furniture,Stool,3,5323.11,5,UPI,No,16773.35
+ORD-1307,12/08/2025,Pune,Electronics,Speaker,5,3282.54,0,Cash,Yes,16627.56
+ORD-1499,30/12/2025,Mumbai,Furniture,Chair,4,5631,20,UPI,Yes,16623.36
+ORD-1302,08/08/2025,Nashik,Furniture,Chair,5,5230.13,20,Cash,Yes,16592.36
+ORD-1418,01/11/2025,Ratnagiri,Furniture,Shelf,5,4184.05,10,UPI,No,16175.38
+ORD-1344,08/09/2025,Ratnagiri,Electronics,Speaker,4,4867.22,10,Net Banking,No,15906.93
+ORD-1431,10/11/2025,Ratnagiri,Electronics,Keyboard,5,4508.4,15,Net Banking,No,15469.71
+ORD-1168,02/05/2025,Ratnagiri,Electronics,Speaker,4,3740.43,5,Card,No,15381.94
+ORD-1398,17/10/2025,Pune,Electronics,Headphones,5,3877.95,10,Card,No,15279.54
+ORD-1380,04/10/2025,Nashik,electronics,Headphones,5,3637.38,0,Net Banking,Yes,15059.73
+ORD-1416,30/10/2025,Ratnagiri,Furniture,Chair,4,4838.38,20,Net Banking,Yes,14908.96
+ORD-1074,23/02/2025,Mumbai,Electronics,Speaker,3,3779.26,0,Card,Yes,14601.95
+ORD-1212,03/06/2025,Ratnagiri,Furniture,Shelf,3,3365.01,0,Net Banking,Yes,14524
+ORD-1067,18/02/2025,Nashik,Furniture,Stool,3,4505.95,5,Net Banking,Yes,14481.9
+ORD-1163,29/04/2025,Mumbai,Electronics,Keyboard,5,2846.68,10,Net Banking,No,14326.66
+ORD-1182,13/05/2025,Pune,Furniture,Chair,4,3101.36,15,Cash,Yes,14190.42
+ORD-1300,07/08/2025,Ratnagiri,electronics,Mouse,5,3590.29,0,UPI,No,14146.42
+ORD-1100,14/03/2025,Kolhapur,Electronics,Mouse,3,4916.31,15,Net Banking,No,14018.29
+ORD-1105,17/03/2025,Nashik,Electronics,Speaker,4,2955.12,0,Net Banking,No,13824.59
+ORD-1099,13/03/2025,Nashik,Furniture,Stool,4,3252.54,10,Cash,Yes,13587.05
+ORD-1195,22/05/2025,Pune,Electronics,Headphones,3,3793.87,0,Card,No,13528.03
+ORD-1261,09/07/2025,Ratnagiri,Furniture,Chair,3,4802.81,10,card,Yes,13313.98
+ORD-1065,16/02/2025,Pune,Electronics,Keyboard,4,3701.7,20,UNKNOWN,No,13073.98
+ORD-1001,01/01/2025,Nashik,Electronics,Speaker,4,4349.55,10,Net Banking,Yes,13064.98
+ORD-1368,25/09/2025,Ratnagiri,Furniture,Chair,4,4479.42,20,Net Banking,Yes,12923.75
+ORD-1265,12/07/2025,Ratnagiri,Furniture,Chair,4,4043.9,20,UPI,Yes,12813.72
+ORD-1003,02/01/2025,Kolhapur,Furniture,Shelf,3,4380.34,20,UPI,Yes,12185.3
+ORD-1425,06/11/2025,Pune,Furniture,UNKNOWN,2,6450,5,Cash,No,12074
+ORD-1069,19/02/2025,Ratnagiri,Electronics,Headphones,4,3462.15,20,Net Banking,Yes,11932.27
+ORD-1306,11/08/2025,Kolhapur,Furniture,Table,2,6787.77,15,UPI,No,11838.63
+ORD-1052,07/02/2025,Mumbai,Furniture,Table,4,2911.65,15,Cash,Yes,11656.25
+ORD-1374,30/09/2025,Ratnagiri,Electronics,Headphones,4,3283.98,5,Card,Yes,11362.38
+ORD-1457,,Mumbai,Electronics,Headphones,4,2686.32,0,Card,No,11236.16
+ORD-1471,09/12/2025,Pune,Electronics,Headphones,5,2528.88,10,Card,Yes,11024.81
+ORD-1293,02/08/2025,Mumbai,Furniture,Stool,5,2103.82,5,UPI,Yes,10960.34
+ORD-1171,05/05/2025,Pune,Furniture,Shelf,1,8564.55,5,Cash,No,10958.29
+ORD-1262,10/07/2025,UNKNOWN,Furniture,Stool,5,2568.97,0,Net Banking,Yes,10909.48
+ORD-1323,23/08/2025,Mumbai,Electronics,Headphones,5,2492.51,5,Net Banking,Yes,10566.86
+ORD-1485,20/12/2025,Ratnagiri,Clothing,T-Shirt,5,2172.38,5,Net Banking,No,10266.11
+ORD-1421,03/11/2025,Nashik,Electronics,Speaker,5,3303.92,20,Card,No,10167.54
+ORD-1282,24/07/2025,Nashik,Furniture,UNKNOWN,2,5041.65,15,Net Banking,No,10086.16
+ORD-1058,11/02/2025,Mumbai,Electronics,Speaker,3,4000.07,10,Cash,No,9950.57
+ORD-1362,21/09/2025,Kolhapur,Electronics,Headphones,4,3002.64,5,Cash,No,9838.88
+ORD-1079,26/02/2025,Mumbai,Furniture,Table,5,1689.51,10,Cash,No,9621.7
+ORD-1407,24/10/2025,Kolhapur,Furniture,Shelf,2,5444.03,10,Card,Yes,9596.02
+ORD-1119,28/03/2025,Pune,Clothing,Jacket,4,2022.08,20,UPI,Yes,9459.81
+ORD-1142,13/04/2025,Pune,Clothing,T-Shirt,4,2182.71,0,Cash,No,9392.38
+ORD-1281,24/07/2025,Ratnagiri,Furniture,Shelf,3,3979.35,10,UPI,No,9375.9
+ORD-1183,13/05/2025,Mumbai,Clothing,T-Shirt,4,2186.28,20,UNKNOWN,No,9266.06
+ORD-1406,23/10/2025,Mumbai,Electronics,Mouse,3,3878.16,10,UPI,Yes,9209.49
+ORD-1014,10/01/2025,Pune,Electronics,Mouse,3,3455.84,15,UPI,Yes,9126.34
+ORD-1017,12/01/2025,Nashik,Furniture,Table,5,1679.45,0,Card,Yes,8848.03
+ORD-1227,14/06/2025,Nashik,electronics,Headphones,3,2802.35,10,UPI,No,8840.93
+ORD-1133,07/04/2025,Kolhapur,Clothing,T-Shirt,4,1881.66,0,Cash,No,8822.51
+ORD-1169,03/05/2025,Kolhapur,Electronics,Keyboard,4,1976.48,20,Net Banking,No,8778.32
+ORD-1462,03/12/2025,Ratnagiri,Furniture,Shelf,3,2855.86,10,UPI,No,8572.6
+ORD-1137,10/04/2025,Mumbai,Furniture,Chair,3,3146.47,10,UPI,Yes,8457.74
+ORD-1408,24/10/2025,Ratnagiri,Furniture,Shelf,2,6677.79,15,Card,Yes,8428.67
+ORD-1094,09/03/2025,Nashik,Electronics,Headphones,2,4280.51,5,Card,No,8369.71
+ORD-1177,09/05/2025,Ratnagiri,Furniture,Stool,3,2817.39,15,Net Banking,Yes,8339.83
+ORD-1053,07/02/2025,Mumbai,Furniture,Chair,2,3741.06,5,Card,No,8336.77
+ORD-1187,16/05/2025,Nashik,Clothing,Shirt,3,2123.19,0,Card,No,8326.29
+ORD-1236,21/06/2025,Nashik,Clothing,Shirt,5,2436.56,20,Cash,Yes,8312.15
+ORD-1190,18/05/2025,Kolhapur,Clothing,Shirt,4,2021.79,5,Cash,No,8287.91
+ORD-1054,08/02/2025,Nashik,Clothing,Jeans,4,2311.78,20,Card,No,8287.81
+ORD-1444,20/11/2025,Nashik,Furniture,Shelf,2,5798.54,10,Cash,No,8258.89
+ORD-1059,12/02/2025,Mumbai,Furniture,Shelf,1,5814.18,0,Card,Yes,8182.94
+ORD-1090,06/03/2025,Kolhapur,Furniture,Shelf,3,2077.03,0,Card,Yes,8135.64
+ORD-1248,30/06/2025,Kolhapur,Clothing,Jeans,4,2099.98,0,Cash,No,8044.91
+ORD-1210,02/06/2025,Mumbai,Electronics,Speaker,3,2245.82,0,Card,Yes,8039.77
+ORD-1299,06/08/2025,Nashik,electronics,Keyboard,5,1733.24,10,Card,Yes,7888.42
+ORD-1480,16/12/2025,Mumbai,Clothing,T-Shirt,3,2368.08,0,UPI,Yes,7810.61
+ORD-1277,21/07/2025,Nashik,Electronics,Headphones,2,4314.59,20,UPI,Yes,7781.41
+ORD-1034,25/01/2025,Nashik,Electronics,Headphones,2,3976.06,5,UPI,Yes,7771.21
+ORD-1430,09/11/2025,Pune,Furniture,Chair,2,4395.63,0,Cash,No,7753.88
+ORD-1448,23/11/2025,Nashik,Electronics,Speaker,2,4424.31,20,UPI,Yes,7738.02
+ORD-1149,18/04/2025,Nashik,Furniture,Chair,1,6954.09,0,UPI,No,7707.09
+ORD-1063,15/02/2025,Nashik,Furniture,Table,3,2008.18,5,Cash,No,7604.55
+ORD-1008,06/01/2025,Kolhapur,Furniture,Shelf,1,7607.76,5,cash,Yes,7489.03
+ORD-1040,29/01/2025,Ratnagiri,Electronics,Speaker,4,2549.96,20,UPI,No,7482.95
+ORD-1255,05/07/2025,Pune,Clothing,T-Shirt,4,1836.31,10,Net Banking,Yes,7453.69
+ORD-1154,22/04/2025,Mumbai,Furniture,Shelf,3,2072.08,10,Net Banking,Yes,7346.24
+ORD-1384,07/10/2025,UNKNOWN,Electronics,Keyboard,4,2383.29,10,Net Banking,Yes,7326.18
+ORD-1474,12/12/2025,Nashik,Electronics,Speaker,4,2149.08,5,Cash,Yes,7288.95
+ORD-1213,04/06/2025,Pune,Electronics,Mouse,3,2279.88,5,Net Banking,Yes,7168.23
+ORD-1030,22/01/2025,Mumbai,Electronics,Headphones,3,2401.45,0,Card,No,7133.37
+ORD-1220,09/06/2025,Kolhapur,Clothing,Jeans,3,2019.96,0,Cash,No,7123.75
+ORD-1303,09/08/2025,Kolhapur,Electronics,Mouse,4,2662.34,20,Card,No,6941.84
+ORD-1112,22/03/2025,Mumbai,Furniture,Table,4,1835.62,10,Cash,Yes,6899.95
+ORD-1121,29/03/2025,Pune,Furniture,Chair,2,2742.35,0,Card,No,6890.31
+ORD-1082,01/03/2025,Ratnagiri,Electronics,Mouse,2,3629.21,10,Cash,No,6871.38
+ORD-1049,05/02/2025,Ratnagiri,Beauty,Lotion,5,1013.47,0,UPI,Yes,6861.66
+ORD-1370,27/09/2025,Nashik,Furniture,Table,4,2277.38,10,Card,No,6803.16
+ORD-1342,06/09/2025,Mumbai,Electronics,Speaker,3,2607.07,5,UPI,Yes,6708.89
+ORD-1420,02/11/2025,Kolhapur,Clothing,Shirt,5,1658.86,5,Net Banking,Yes,6666.26
+ORD-1019,14/01/2025,Kolhapur,Electronics,Headphones,3,2496.57,20,Card,No,6639.78
+ORD-1107,19/03/2025,Kolhapur,furniture,Stool,1,6837.28,20,UPI,Yes,6600.16
+ORD-1304,10/08/2025,Nashik,electronics,Headphones,3,2615.32,10,Cash,No,6557.19
+ORD-1239,23/06/2025,Mumbai,Clothing,Jacket,5,1410.45,5,UPI,No,6551.19
+ORD-1042,30/01/2025,Kolhapur,Furniture,Shelf,2,3805.73,10,Net Banking,No,6539.11
+ORD-1490,23/12/2025,Kolhapur,Furniture,Table,1,7326.31,5,UPI,Yes,6516.52
+ORD-1211,03/06/2025,Kolhapur,Beauty,Soap,5,1176.07,0,Cash,Yes,6494.39
+ORD-1390,11/10/2025,Kolhapur,Furniture,Chair,3,3090.9,15,Net Banking,Yes,6447.58
+ORD-1329,28/08/2025,Kolhapur,Clothing,T-Shirt,4,2370.78,10,Net Banking,No,6423.78
+ORD-1161,27/04/2025,Kolhapur,Electronics,Speaker,1,4784.75,10,UPI,Yes,6352.84
+ORD-1096,11/03/2025,Pune,Clothing,Jeans,3,2167.03,15,Card,Yes,6319.8
+ORD-1156,24/04/2025,UNKNOWN,Electronics,UNKNOWN,1,4731.08,5,UPI,Yes,6317.41
+ORD-1238,22/06/2025,Kolhapur,Furniture,Table,1,5781.43,20,UPI,Yes,6256.32
+ORD-1333,31/08/2025,Mumbai,Furniture,Shelf,2,4405.03,20,UPI,No,6177.45
+ORD-1151,20/04/2025,Mumbai,Electronics,Speaker,2,25000,15,Cash,No,6176.38
+ORD-1027,19/01/2025,Ratnagiri,Electronics,Keyboard,2,3744.18,15,Net Banking,No,6066.38
+ORD-1002,01/01/2025,Mumbai,Furniture,Stool,4,1763.34,15,Net Banking,No,6059.23
+ORD-1162,28/04/2025,Kolhapur,Electronics,Keyboard,5,947.19,0,Card,Yes,6056.32
+ORD-1061,13/02/2025,Ratnagiri,Electronics,Speaker,5,938.68,0,Cash,No,6013.2
+ORD-1363,22/09/2025,Kolhapur,Furniture,Stool,1,8731.02,15,Card,No,6009.72
+ORD-1440,17/11/2025,Mumbai,Clothing,Jeans,5,1891.17,20,Net Banking,No,5962.14
+ORD-1136,09/04/2025,Mumbai,Clothing,T-Shirt,3,2230.86,20,Cash,Yes,5954.74
+ORD-1399,18/10/2025,Ratnagiri,Electronics,Speaker,5,1271.66,5,Card,No,5952.22
+ORD-1317,19/08/2025,Nashik,Electronics,Headphones,3,2445.56,15,Net Banking,No,5909.64
+ORD-1467,06/12/2025,Pune,Furniture,Table,3,-150,15,Net Banking,No,5879.78
+ORD-1039,28/01/2025,Mumbai,Electronics,Mouse,5,1045.56,0,Card,No,5776.75
+ORD-1400,19/10/2025,Nashik,Clothing,Jacket,4,2258.22,15,Card,Yes,5628.61
+ORD-1437,15/11/2025,Nashik,Furniture,Shelf,2,3094.99,5,Cash,No,5566.75
+ORD-1166,01/05/2025,Pune,Clothing,Jacket,50,1687.78,10,Cash,No,5561.47
+ORD-1159,26/04/2025,Pune,Clothing,T-Shirt,2,2365.04,0,Card,Yes,5546.44
+ORD-1434,12/11/2025,Pune,Furniture,Shelf,1,8059.16,5,Net Banking,No,5541.14
+ORD-1097,12/03/2025,Mumbai,Electronics,Speaker,2,2694.56,5,Cash,No,5378.07
+ORD-1050,05/02/2025,Ratnagiri,Beauty,Soap,5,1177.12,20,Card,Yes,5364.64
+ORD-1229,16/06/2025,Mumbai,Clothing,T-Shirt,3,2210.67,15,Cash,No,5265.36
+ORD-1233,19/06/2025,Ratnagiri,Furniture,UNKNOWN,4,1223.87,10,UPI,Yes,5197.32
+ORD-1047,03/02/2025,Nashik,Beauty,Shampoo,5,1060.01,10,UPI,No,5192.12
+ORD-1460,01/12/2025,Kolhapur,Electronics,Headphones,3,2448.22,20,Net Banking,Yes,5174.19
+ORD-1230,17/06/2025,Pune,Clothing,T-Shirt,2,2485.47,10,Card,Yes,5116.31
+ORD-1138,10/04/2025,Mumbai,Electronics,Mouse,1,4419.89,5,Card,No,5079.76
+ORD-1429,09/11/2025,Pune,Beauty,Soap,5,1117.32,0,UPI,Yes,5079.11
+ORD-1057,10/02/2025,Kolhapur,Furniture,Chair,4,1401.29,15,Net Banking,No,5068.87
+ORD-1176,08/05/2025,Nashik,Clothing,Jeans,2,2298.24,15,Card,No,5057.64
+ORD-1202,27/05/2025,Mumbai,Electronics,Speaker,2,2172.7,10,Cash,No,5004.43
+ORD-1493,25/12/2025,Mumbai,Furniture,Shelf,1,5206.42,5,Card,Yes,4932.44
+ORD-1351,13/09/2025,Ratnagiri,Furniture,Stool,3,2051.71,5,UPI,Yes,4883.1
+ORD-1064,15/02/2025,Ratnagiri,Furniture,Table,1,5289.84,15,Cash,No,4861.32
+ORD-1332,30/08/2025,Mumbai,Clothing,T-Shirt,3,1945.98,10,Net Banking,Yes,4844.07
+ORD-1085,03/03/2025,Kolhapur,Clothing,Jeans,3,1361.82,20,Net Banking,Yes,4743.94
+ORD-1258,07/07/2025,Kolhapur,Electronics,Keyboard,2,2418.58,0,UPI,No,4598.03
+ORD-1266,13/07/2025,Pune,Furniture,Chair,2,2897.11,20,Card,No,4580.81
+ORD-1284,26/07/2025,Nashik,Electronics,Speaker,2,2296.92,0,Net Banking,No,4578.12
+ORD-1160,26/04/2025,Pune,Clothing,Jeans,3,1457.28,10,UPI,No,4477.43
+ORD-1369,26/09/2025,Pune,Beauty,Face Wash,5,1121.19,0,Cash,No,4465.98
+ORD-1309,13/08/2025,Ratnagiri,Clothing,Jacket,5,895.51,5,UNKNOWN,Yes,4434.35
+ORD-1175,07/05/2025,Ratnagiri,Beauty,Soap,4,827.99,5,UPI,Yes,4319.32
+ORD-1257,06/07/2025,Mumbai,Electronics,Headphones,2,2203.48,10,Cash,No,4272.48
+ORD-1461,02/12/2025,Ratnagiri,Clothing,T-Shirt,2,2246.7,15,Cash,Yes,4178.01
+ORD-1311,15/08/2025,Pune,Clothing,T-Shirt,2,2123.88,10,Net Banking,Yes,4148.78
+ORD-1152,21/04/2025,Pune,Clothing,Jacket,2,2278.69,20,Net Banking,Yes,4131.8
+ORD-1208,31/05/2025,Mumbai,Groceries,Rice,5,839.51,20,UPI,No,4094.67
+ORD-1191,19/05/2025,Pune,Clothing,Jeans,2,2053.13,15,UPI,Yes,4008.02
+ORD-1446,21/11/2025,Ratnagiri,Furniture,Stool,3,1973.99,20,Card,Yes,3993.53
+ORD-1104,,Pune,Groceries,Snacks,5,887.56,10,Cash,No,3959.97
+ORD-1396,16/10/2025,Nashik,Clothing,Shirt,3,1811.18,0,UPI,No,3959.66
+ORD-1170,04/05/2025,Nashik,Groceries,Rice,5,807.54,10,Card,No,3917.43
+ORD-1415,29/10/2025,Kolhapur,Electronics,Keyboard,1,4647.19,0,Card,No,3862.46
+ORD-1491,24/12/2025,Ratnagiri,Electronics,Speaker,1,4601.55,0,UPI,No,3822.72
+ORD-1286,27/07/2025,Kolhapur,Clothing,Shirt,2,2116.59,15,Card,No,3765.35
+ORD-1118,27/03/2025,Nashik,Clothing,Jacket,3,1236.37,15,Card,No,3761.18
+ORD-1037,27/01/2025,Mumbai,Beauty,Face Wash,3,1118.87,0,Cash,Yes,3731.56
+ORD-1331,29/08/2025,Kolhapur,Electronics,Mouse,4,1092.75,20,Cash,Yes,3668.97
+ORD-1056,10/02/2025,Kolhapur,Electronics,UNKNOWN,1,3596.07,5,Card,No,3664.67
+ORD-1326,26/08/2025,Ratnagiri,Furniture,Chair,1,5794.77,20,Card,No,3656.39
+ORD-1402,20/10/2025,Mumbai,electronics,Mouse,5,893.52,10,UPI,Yes,3651.9
+ORD-1345,08/09/2025,UNKNOWN,Electronics,Keyboard,1,4335.19,5,Net Banking,No,3646.85
+ORD-1132,06/04/2025,Ratnagiri,Clothing,T-Shirt,3,964.68,10,Cash,No,3606.76
+ORD-1032,23/01/2025,Kolhapur,Groceries,Oil,5,682.24,0,UPI,Yes,3584.1
+ORD-1414,29/10/2025,Kolhapur,Beauty,Shampoo,5,979.03,15,Net Banking,No,3529.14
+ORD-1089,06/03/2025,Ratnagiri,Furniture,Shelf,1,3919.09,15,UPI,No,3447.56
+ORD-1087,04/03/2025,Pune,Beauty,UNKNOWN,3,1039.33,20,Card,Yes,3445.19
+ORD-1022,16/01/2025,Pune,Electronics,Keyboard,4,875.65,0,Net Banking,Yes,3395.1
+ORD-1356,16/09/2025,Mumbai,Electronics,Speaker,1,4283.65,15,Net Banking,Yes,3318.01
+ORD-1325,25/08/2025,Mumbai,Groceries,Rice,5,874.37,15,Card,Yes,3316.75
+ORD-1216,06/06/2025,Ratnagiri,Clothing,T-Shirt,3,1125.47,15,Net Banking,No,3287.86
+ORD-1009,06/01/2025,Ratnagiri,Clothing,Shirt,4,699.79,0,Card,No,3274.88
+ORD-1319,20/08/2025,Kolhapur,Beauty,Face Wash,5,891.79,15,Cash,Yes,3254.55
+ORD-1268,14/07/2025,Ratnagiri,Beauty,Shampoo,4,948.89,5,Net Banking,No,3242.68
+ORD-1189,18/05/2025,Pune,Furniture,Shelf,1,3342.11,20,UNKNOWN,Yes,3229.98
+ORD-1295,03/08/2025,Kolhapur,Electronics,Speaker,1,4458.01,15,Card,Yes,3216.7
+ORD-1272,17/07/2025,Mumbai,Furniture,Shelf,1,4118.3,20,UPI,No,3208.13
+ORD-1146,16/04/2025,Nashik,Beauty,Lotion,5,521.99,20,Card,No,3168.41
+ORD-1496,28/12/2025,Nashik,Beauty,Shampoo,4,759,0,UPI,Yes,3131.92
+ORD-1411,27/10/2025,Mumbai,Clothing,Shirt,5,1011.83,10,Card,No,3083.84
+ORD-1310,14/08/2025,Nashik,Furniture,Stool,1,5072.22,20,Net Banking,Yes,3048.2
+ORD-1155,23/04/2025,Mumbai,Clothing,Shirt,3,916.07,15,net banking,No,3046.58
+ORD-1269,15/07/2025,Pune,Beauty,Face Wash,4,719.71,0,UPI,Yes,3023.78
+ORD-1497,28/12/2025,UNKNOWN,Beauty,Lotion,5,763.66,0,Cash,No,3000.3
+ORD-1313,16/08/2025,Kolhapur,Electronics,Mouse,1,3328.68,10,Cash,Yes,2991.74
+ORD-1297,04/08/2025,Ratnagiri,Groceries,Rice,4,764.18,5,Net Banking,No,2968.88
+ORD-1486,20/12/2025,Pune,Groceries,Rice,5,619.76,0,Card,No,2957.14
+ORD-1084,02/03/2025,Pune,Beauty,Lotion,3,1111.58,20,Net Banking,No,2930.05
+ORD-1426,07/11/2025,Ratnagiri,Beauty,Face Wash,5,839.71,15,Card,Yes,2908.05
+ORD-1350,12/09/2025,Nashik,Clothing,T-Shirt,2,2358.04,20,Card,Yes,2900.74
+ORD-1241,25/06/2025,Ratnagiri,Clothing,Shirt,4,704.2,15,Net Banking,No,2899.73
+ORD-1439,16/11/2025,Pune,Clothing,Jacket,2,1862.4,0,Net Banking,No,2887.44
+ORD-1476,13/12/2025,Kolhapur,Furniture,Shelf,2,1565.28,5,Cash,Yes,2886.76
+ORD-1253,03/07/2025,Mumbai,Clothing,T-Shirt,2,1441.13,5,Card,Yes,2873.33
+ORD-1441,17/11/2025,Kolhapur,Electronics,Speaker,1,4144.01,10,Net Banking,Yes,2828.21
+ORD-1252,03/07/2025,Kolhapur,Electronics,Mouse,2,1653.9,20,UPI,No,2777.12
+ORD-1449,23/11/2025,Ratnagiri,Beauty,Shampoo,5,851.4,20,Net Banking,No,2745.17
+ORD-1254,04/07/2025,Pune,Beauty,Face Wash,4,615.81,5,Cash,No,2719.95
+ORD-1060,13/02/2025,Pune,Groceries,Oil,4,696.97,10,Card,No,2700.11
+ORD-1312,15/08/2025,Ratnagiri,Groceries,Snacks,5,726.67,20,Card,No,2665.17
+ORD-1263,11/07/2025,Kolhapur,Furniture,Stool,1,3309.09,20,Card,Yes,2651.65
+ORD-1102,15/03/2025,Mumbai,Groceries,Tea,5,515.67,10,Net Banking,No,2647.38
+ORD-1083,01/03/2025,Kolhapur,Clothing,Jacket,2,1220.69,10,Card,No,2642.05
+ORD-1055,09/02/2025,Mumbai,Beauty,Soap,3,980.92,15,Cash,No,2627.86
+ORD-1383,06/10/2025,Kolhapur,Beauty,Lotion,5,927.28,20,Cash,Yes,2627.78
+ORD-1324,24/08/2025,Nashik,Groceries,Snacks,-1,839.43,5,Net Banking,No,2596.62
+ORD-1348,11/09/2025,Mumbai,Groceries,Oil,4,773.26,5,Net Banking,Yes,2574.88
+ORD-1194,21/05/2025,Nashik,Clothing,UNKNOWN,1,2186.8,0,Net Banking,Yes,2559.94
+ORD-1139,11/04/2025,UNKNOWN,Groceries,Oil,4,664.16,15,Net Banking,No,2537.73
+ORD-1470,09/12/2025,Nashik,Beauty,Soap,5,601.04,15,Card,Yes,2526.24
+ORD-1381,05/10/2025,Nashik,Furniture,Stool,1,3126.19,0,Card,Yes,2510.25
+ORD-1251,02/07/2025,Pune,groceries,Oil,3,680.88,5,Card,Yes,2501.33
+ORD-1193,21/05/2025,Ratnagiri,Clothing,T-Shirt,1,1992.9,10,Net Banking,Yes,2462.82
+ORD-1091,07/03/2025,Pune,Clothing,Jacket,5,568.59,20,UPI,No,2456.73
+ORD-1209,01/06/2025,Ratnagiri,Groceries,Tea,3,773.05,0,Card,No,2451.25
+ORD-1148,18/04/2025,Mumbai,Clothing,Jeans,4,616.46,0,Net Banking,Yes,2430.1
+ORD-1179,10/05/2025,Ratnagiri,Clothing,Jeans,1,2171.46,20,Cash,Yes,2410.09
+ORD-1389,11/10/2025,Pune,Electronics,Mouse,2,2100.03,20,UPI,No,2394.23
+ORD-1147,17/04/2025,Pune,Clothing,Jeans,1,2354.61,15,Cash,No,2390.81
+ORD-1436,14/11/2025,UNKNOWN,Clothing,Jacket,5,763.76,20,Cash,No,2384.46
+ORD-1186,15/05/2025,Nashik,Clothing,Jacket,4,560.49,0,Net Banking,No,2340.97
+ORD-1140,12/04/2025,Nashik,Electronics,Keyboard,5,457.36,10,Cash,Yes,2329.83
+ORD-1023,17/01/2025,Nashik,Beauty,Lotion,3,741.83,5,Cash,Yes,2327.62
+ORD-1217,07/06/2025,Kolhapur,Groceries,Oil,3,837.65,20,UPI,Yes,2287.49
+ORD-1201,26/05/2025,Pune,Groceries,Rice,5,458.13,15,Net Banking,No,2285.09
+ORD-1367,24/09/2025,Nashik,Clothing,T-Shirt,2,1572.18,5,UPI,Yes,2276.46
+ORD-1174,07/05/2025,Mumbai,Electronics,Mouse,4,490.93,15,Net Banking,No,2264.03
+ORD-1447,22/11/2025,Pune,Clothing,T-Shirt,4,824.03,15,Cash,Yes,2242.81
+ORD-1043,31/01/2025,Kolhapur,Clothing,Jeans,3,782.49,5,UPI,No,2228.3
+ORD-1150,19/04/2025,Mumbai,Beauty,Face Wash,3,604.63,10,Cash,Yes,2221.03
+ORD-1289,30/07/2025,Ratnagiri,Clothing,Shirt,-2,735.83,20,UPI,No,2197.3
+ORD-1012,09/01/2025,Pune,Electronics,Mouse,4,541.76,5,Cash,Yes,2181.98
+ORD-1122,30/03/2025,Kolhapur,Furniture,Table,1,1626.28,0,Card,No,2157.98
+ORD-1334,31/08/2025,Mumbai,Clothing,Jacket,4,568.69,0,UPI,Yes,2150.48
+ORD-1445,20/11/2025,Mumbai,Clothing,Shirt,2,1312.33,10,Cash,No,2148.4
+ORD-1498,29/12/2025,Kolhapur,Beauty,Lotion,5,609.63,10,Net Banking,No,2146.21
+ORD-1173,06/05/2025,Pune,Groceries,Oil,4,418.44,10,Card,Yes,2145.42
+ORD-1349,11/09/2025,Ratnagiri,Groceries,Oil,4,465.36,0,Card,No,2116.76
+ORD-1315,18/08/2025,Pune,Electronics,Speaker,5,497.32,10,Card,No,2114.79
+ORD-1343,07/09/2025,Nashik,Clothing,T-Shirt,4,848.07,20,Cash,No,2112.02
+ORD-1111,22/03/2025,Nashik,Beauty,Face Wash,4,462.96,0,Net Banking,Yes,2107.64
+ORD-1464,04/12/2025,Pune,Groceries,Snacks,3,758.84,5,Net Banking,No,2104.43
+ORD-1279,22/07/2025,Kolhapur,Electronics,Speaker,1,2429.62,15,Card,Yes,2099.08
+ORD-1463,04/12/2025,Ratnagiri,Electronics,Mouse,2,1396.51,5,Card,No,2096.78
+ORD-1123,30/03/2025,Pune,Groceries,Rice,5,378.95,5,UPI,Yes,2095.53
+ORD-1361,20/09/2025,Pune,Beauty,Shampoo,4,642.81,5,Card,Yes,2086.84
+ORD-1206,30/05/2025,Ratnagiri,Beauty,UNKNOWN,3,553.46,5,Net Banking,No,2083.85
+ORD-1250,01/07/2025,Mumbai,Beauty,Soap,4,556.09,5,Card,No,2075.88
+ORD-1143,14/04/2025,Ratnagiri,Beauty,Lotion,4,504.54,20,Card,Yes,2060.29
+ORD-1222,11/06/2025,UNKNOWN,Clothing,Jacket,1,2175.19,0,Net Banking,No,2054.94
+ORD-1215,06/06/2025,Nashik,Clothing,Shirt,2,971.61,10,UPI,No,2054.04
+ORD-1392,13/10/2025,Kolhapur,Groceries,Tea,4,724.15,10,Net Banking,No,2053.83
+ORD-1214,05/06/2025,Pune,Beauty,Soap,4,448.77,5,Cash,Yes,2044.19
+ORD-1018,13/01/2025,Ratnagiri,Groceries,Oil,4,709.73,20,Cash,Yes,2026
+ORD-1278,22/07/2025,Mumbai,Beauty,Soap,3,773.19,5,Net Banking,No,1981.2
+ORD-1500,31/12/2025,Pune,Clothing,Jacket,4,499.19,10,Cash,Yes,1977.58
+ORD-1377,02/10/2025,Mumbai,Electronics,Headphones,3,982.19,10,Card,No,1945.6
+ORD-1116,25/03/2025,Mumbai,Beauty,Soap,2,911.4,10,Cash,Yes,1942.66
+ORD-1093,09/03/2025,Ratnagiri,Beauty,Face Wash,4,407.11,5,Cash,Yes,1926.61
+ORD-1394,,Pune,Beauty,Lotion,4,548.8,5,Cash,Yes,1907.75
+ORD-1308,12/08/2025,Nashik,Clothing,Jacket,1,2288.03,5,Net Banking,No,1903.4
+ORD-1318,20/08/2025,Ratnagiri,Furniture,Stool,1,2182.41,0,UPI,No,1902.98
+ORD-1141,13/04/2025,Pune,Beauty,Face Wash,4,0,20,Net Banking,Yes,1894.68
+ORD-1260,08/07/2025,Ratnagiri,Groceries,Tea,3,821.4,20,UPI,No,1889.07
+ORD-1275,19/07/2025,Kolhapur,Furniture,Table,1,1820.82,5,UPI,Yes,1836.77
+ORD-1004,03/01/2025,Nashik,Beauty,Soap,2,929.06,15,Net Banking,No,1830.88
+ORD-1484,19/12/2025,Mumbai,Clothing,Shirt,4,585.66,15,Cash,No,1821.61
+ORD-1482,17/12/2025,Pune,Groceries,Rice,5,401.27,15,UPI,Yes,1818.4
+ORD-1489,22/12/2025,Ratnagiri,Furniture,Chair,1,2546.6,20,UNKNOWN,Yes,1812.54
+ORD-1011,08/01/2025,Nashik,Groceries,Tea,4,526.1,10,Card,Yes,1807.27
+ORD-1242,25/06/2025,Ratnagiri,Furniture,Stool,1,1451.81,5,Net Banking,Yes,1806.62
+ORD-1200,26/05/2025,Nashik,Clothing,Shirt,1,1489.54,10,UPI,Yes,1766.87
+ORD-1453,26/11/2025,Pune,Clothing,Jeans,4,627.86,10,UPI,Yes,1757.3
+ORD-1296,04/08/2025,Ratnagiri,groceries,Oil,4,442.18,5,Cash,Yes,1755.53
+ORD-1078,26/02/2025,Nashik,Groceries,Tea,3,598.34,15,Card,Yes,1750.68
+ORD-1015,11/01/2025,Kolhapur,Clothing,T-Shirt,1,1875.31,0,Card,No,1749.59
+ORD-1494,26/12/2025,Kolhapur,Beauty,Face Wash,2,808.91,10,Card,Yes,1709.61
+ORD-1360,19/09/2025,Kolhapur,Groceries,Oil,5,405.59,5,Net Banking,Yes,1684.19
+ORD-1130,05/04/2025,Kolhapur,Beauty,Soap,5,364.78,20,Card,Yes,1663.79
+ORD-1243,26/06/2025,Mumbai,beauty,Shampoo,2,685.33,15,Card,Yes,1662.34
+ORD-1483,18/12/2025,Nashik,Groceries,Snacks,3,597.95,5,Net Banking,Yes,1651.33
+ORD-1197,23/05/2025,Mumbai,Beauty,Face Wash,4,277.45,0,Cash,Yes,1644.73
+ORD-1487,21/12/2025,Kolhapur,Groceries,Tea,3,639.66,5,Card,No,1641.35
+ORD-1481,17/12/2025,Pune,Beauty,Soap,3,763.52,15,Net Banking,No,1640.97
+ORD-1330,28/08/2025,Mumbai,Furniture,Table,1,2706.11,20,Cash,No,1637.45
+ORD-1016,11/01/2025,Ratnagiri,Beauty,Face Wash,3,579.7,15,Card,Yes,1633.74
+ORD-1353,14/09/2025,Kolhapur,Furniture,Chair,2,972.32,5,Cash,Yes,1631.93
+ORD-1196,23/05/2025,Ratnagiri,Groceries,Snacks,4,356.4,10,Net Banking,Yes,1626.96
+ORD-1320,21/08/2025,Mumbai,Groceries,Oil,5,349.31,10,Cash,No,1612.05
+ORD-1280,23/07/2025,Pune,Electronics,Speaker,1,1724.13,15,Card,Yes,1611.18
+ORD-1354,15/09/2025,UNKNOWN,Groceries,Oil,5,322.01,5,UPI,Yes,1595.23
+ORD-1020,14/01/2025,Pune,Groceries,Rice,3,692.33,20,Card,Yes,1592.13
+ORD-1207,31/05/2025,Kolhapur,Electronics,Keyboard,2,654.24,5,Card,No,1579.48
+ORD-1339,04/09/2025,Kolhapur,Electronics,Speaker,5,502.44,20,Cash,No,1534.87
+ORD-1459,01/12/2025,Nashik,Groceries,Tea,3,601.4,10,Cash,No,1522.57
+ORD-1071,21/02/2025,Kolhapur,Clothing,UNKNOWN,5,262.22,0,Net Banking,Yes,1519.28
+ORD-1352,14/09/2025,Kolhapur,Groceries,Tea,2,837.79,0,UNKNOWN,No,1496.17
+ORD-1287,28/07/2025,Ratnagiri,Clothing,Shirt,4,374.22,10,UPI,Yes,1478.37
+ORD-1443,19/11/2025,Ratnagiri,Beauty,Shampoo,3,630.6,5,UPI,No,1469.18
+ORD-1180,11/05/2025,Pune,Groceries,Tea,5,250.02,5,Net Banking,Yes,1458.52
+ORD-1247,29/06/2025,Nashik,Clothing,T-Shirt,4,364.38,15,Net Banking,No,1443.79
+ORD-1199,25/05/2025,Kolhapur,Beauty,Soap,5,295.38,20,Cash,No,1442.81
+ORD-1378,03/10/2025,Nashik,Beauty,Soap,3,765.93,15,Net Banking,Yes,1441.37
+ORD-1028,20/01/2025,Nashik,Beauty,Face Wash,2,701.43,0,Net Banking,No,1440.42
+ORD-1472,10/12/2025,Pune,Beauty,Lotion,3,496.32,5,Cash,No,1439.09
+ORD-1025,18/01/2025,Pune,Groceries,Oil,5,325.15,5,UPI,No,1428.23
+ORD-1405,22/10/2025,Mumbai,Beauty,Lotion,5,441.16,10,Card,No,1411.11
+ORD-1388,10/10/2025,Ratnagiri,Groceries,Oil,5,363.99,10,Cash,Yes,1405.04
+ORD-1274,19/07/2025,Ratnagiri,Groceries,Oil,2,724.61,5,Cash,Yes,1384.06
+ORD-1045,02/02/2025,Nashik,Beauty,Soap,3,398.89,0,UPI,No,1376.28
+ORD-1048,04/02/2025,Mumbai,Beauty,Face Wash,2,719.78,5,cash,No,1365.52
+ORD-1205,29/05/2025,Mumbai,Groceries,Rice,2,543.76,5,UPI,Yes,1361.83
+ORD-1438,15/11/2025,Ratnagiri,Beauty,Soap,3,663.49,15,UPI,Yes,1356.34
+ORD-1244,27/06/2025,Ratnagiri,Electronics,Mouse,1,1451.77,10,Net Banking,No,1339.1
+ORD-1046,02/02/2025,Kolhapur,Furniture,Chair,1,1143.07,0,Cash,Yes,1332.23
+ORD-1131,05/04/2025,Mumbai,Beauty,Soap,1,990.74,5,Card,Yes,1307.78
+ORD-1442,18/11/2025,Ratnagiri,Clothing,Jeans,3,488.37,10,Cash,No,1303.89
+ORD-1098,12/03/2025,Pune,beauty,Soap,4,278.81,15,UPI,Yes,1297.68
+ORD-1432,11/11/2025,Kolhapur,Groceries,Rice,2,850.55,10,Card,No,1297.47
+ORD-1492,25/12/2025,Kolhapur,Groceries,Rice,2,826.06,5,UPI,Yes,1296.07
+ORD-1114,24/03/2025,Kolhapur,Groceries,Rice,2,585.7,10,UNKNOWN,No,1290.52
+ORD-1077,25/02/2025,Nashik,Groceries,Snacks,2,532.28,15,Cash,Yes,1285.35
+ORD-1246,28/06/2025,Ratnagiri,Clothing,Jacket,1,1325.38,10,Card,No,1275.2
+ORD-1041,30/01/2025,Kolhapur,Clothing,Jacket,2,773.44,15,Net Banking,Yes,1240.88
+ORD-1338,,Ratnagiri,Clothing,Shirt,1,1409.05,0,UPI,No,1222.41
+ORD-1031,22/01/2025,Pune,Beauty,Soap,2,661.12,20,Card,Yes,1215.33
+ORD-1346,09/09/2025,Ratnagiri,Clothing,T-Shirt,4,319.91,5,Card,Yes,1215.11
+ORD-1237,22/06/2025,Nashik,Beauty,Shampoo,2,518.49,5,Net Banking,Yes,1212.07
+ORD-1427,07/11/2025,Pune,Clothing,Jeans,3,474.89,0,UPI,Yes,1191.33
+ORD-1301,07/08/2025,Kolhapur,Furniture,Table,1,1419.71,10,Card,No,1186.61
+ORD-1341,06/09/2025,Mumbai,Beauty,Lotion,3,456.64,0,Cash,Yes,1183.18
+ORD-1419,01/11/2025,Pune,Clothing,Jacket,2,760.07,0,UPI,No,1174.63
+ORD-1477,14/12/2025,Mumbai,Furniture,Shelf,2,1000.65,20,UPI,No,1160.54
+ORD-1267,14/07/2025,Mumbai,Beauty,Soap,3,389.35,5,cash,Yes,1152.93
+ORD-1115,25/03/2025,Nashik,beauty,Soap,3,398.69,10,Cash,Yes,1149.32
+ORD-1128,03/04/2025,Mumbai,Beauty,Face Wash,5,203.91,0,Card,No,1147.84
+ORD-1478,14/12/2025,Pune,Groceries,Rice,5,226.44,0,Card,Yes,1138.88
+ORD-1036,26/01/2025,Mumbai,Beauty,Lotion,4,303.75,10,Card,No,1130.52
+ORD-1129,04/04/2025,Nashik,Clothing,Shirt,4,260.67,20,UPI,Yes,1122.07
+ORD-1134,08/04/2025,Mumbai,Electronics,UNKNOWN,1,979.72,10,UPI,No,1118.03
+ORD-1158,25/04/2025,Ratnagiri,Beauty,Lotion,1,1059.52,20,UPI,No,1114.51
+ORD-1435,13/11/2025,Kolhapur,Electronics,Keyboard,1,1308.42,10,Net Banking,Yes,1114.29
+ORD-1033,24/01/2025,Ratnagiri,Electronics,Headphones,1,1105.11,20,Net Banking,No,1105.85
+ORD-1366,24/09/2025,Pune,Groceries,Tea,2,610.12,5,Net Banking,Yes,1105.31
+ORD-1271,16/07/2025,Nashik,Clothing,T-Shirt,1,1172.61,0,Card,Yes,1082
+ORD-1379,03/10/2025,Nashik,Electronics,Headphones,1,1394.84,10,Cash,Yes,1076.87
+ORD-1145,16/04/2025,Kolhapur,Groceries,Rice,1,679.5,5,Cash,Yes,1024.91
+ORD-1424,05/11/2025,Mumbai,Groceries,Rice,4,292.81,5,Card,No,1021.25
+ORD-1335,01/09/2025,Pune,Groceries,Oil,3,419.33,0,Cash,No,1004.99
+ORD-1181,12/05/2025,Ratnagiri,Beauty,Soap,1,936.43,15,Cash,Yes,997
+ORD-1403,21/10/2025,Mumbai,Beauty,Soap,4,301.74,0,net banking,No,975.87
+ORD-1126,02/04/2025,Nashik,Beauty,Lotion,2,450.42,5,Cash,Yes,968.04
+ORD-1228,15/06/2025,Nashik,Groceries,Oil,1,854.7,0,Net Banking,Yes,962.29
+ORD-1382,05/10/2025,Kolhapur,Clothing,Jeans,4,338.93,5,UPI,Yes,953.43
+ORD-1192,20/05/2025,Nashik,Groceries,Snacks,5,172.03,0,UPI,Yes,942.74
+ORD-1454,27/11/2025,Mumbai,Electronics,Keyboard,3,412.45,20,cash,No,939.84
+ORD-1225,13/06/2025,Kolhapur,Clothing,Jacket,1,933.54,5,Card,No,935.81
+ORD-1423,04/11/2025,Mumbai,beauty,Lotion,2,569.43,10,Net Banking,No,934.29
+ORD-1410,26/10/2025,Kolhapur,Groceries,Tea,2,549.36,0,Net Banking,Yes,933.32
+ORD-1153,21/04/2025,Kolhapur,Groceries,Rice,3,301.84,0,Net Banking,Yes,915.39
+ORD-1120,28/03/2025,Kolhapur,Groceries,Tea,2,480.95,20,Net Banking,No,902.67
+ORD-1395,15/10/2025,Kolhapur,Groceries,Oil,4,255.73,5,Net Banking,No,887.28
+ORD-1475,12/12/2025,UNKNOWN,Groceries,Snacks,2,608.35,20,cash,No,884.8
+ORD-1135,08/04/2025,Nashik,furniture,Shelf,1,733.26,20,Card,No,881.88
+ORD-1376,01/10/2025,Kolhapur,Beauty,Soap,2,560.59,0,Cash,No,876.06
+ORD-1468,07/12/2025,Ratnagiri,Clothing,Shirt,3,313.66,0,Card,Yes,869.04
+ORD-1336,02/09/2025,Nashik,Groceries,Rice,4,361.4,15,UPI,Yes,868.83
+ORD-1062,14/02/2025,Ratnagiri,Beauty,Soap,2,453.67,15,Cash,No,835.42
+ORD-1473,11/12/2025,Nashik,Groceries,Oil,4,220.11,5,UPI,Yes,816.3
+ORD-1364,22/09/2025,Kolhapur,Groceries,Rice,2,542.38,20,UPI,Yes,814.13
+ORD-1391,12/10/2025,Ratnagiri,Furniture,Stool,1,897.18,0,UPI,No,800.86
+ORD-1006,04/01/2025,Ratnagiri,Beauty,Lotion,2,444.92,20,upi,No,797.24
+ORD-1007,05/01/2025,Mumbai,Groceries,Rice,4,235.14,10,Net Banking,No,795.83
+ORD-1066,17/02/2025,Mumbai,Beauty,Lotion,1,738.85,0,Cash,Yes,765.98
+ORD-1223,11/06/2025,Ratnagiri,Groceries,Oil,1,737.43,0,Net Banking,No,760.02
+ORD-1165,30/04/2025,Kolhapur,Beauty,Shampoo,1,777.43,15,UPI,Yes,754.92
+ORD-1125,,Kolhapur,Groceries,Snacks,3,263.9,20,UNKNOWN,Yes,731.53
+ORD-1108,20/03/2025,Nashik,Electronics,Mouse,2,420.7,20,UPI,No,719.16
+ORD-1292,01/08/2025,Mumbai,Beauty,Soap,1,728.04,5,Net Banking,Yes,713.81
+ORD-1305,10/08/2025,Nashik,Beauty,Soap,3,282.59,10,UPI,Yes,709.02
+ORD-1010,07/01/2025,Pune,Groceries,Tea,2,434.67,15,UPI,No,697.67
+ORD-1358,18/09/2025,Kolhapur,Electronics,Headphones,2,557.23,15,Card,No,697.55
+ORD-1412,27/10/2025,Mumbai,Clothing,Shirt,2,363.35,5,Cash,No,695.3
+ORD-1044,01/02/2025,Kolhapur,Beauty,Face Wash,3,243.71,10,UPI,Yes,694.34
+ORD-1458,30/11/2025,Nashik,Groceries,Snacks,1,798.59,0,Card,Yes,690.5
+ORD-1092,08/03/2025,Pune,Beauty,Soap,1,605.65,10,Net Banking,No,683.65
+ORD-1450,24/11/2025,Nashik,Groceries,Tea,1,807.54,10,Card,Yes,674.26
+ORD-1073,22/02/2025,Nashik,Beauty,Lotion,5,124.97,20,Card,Yes,668.06
+ORD-1172,05/05/2025,Mumbai,Beauty,Lotion,1,650.01,15,Card,No,656.8
+ORD-1465,05/12/2025,Ratnagiri,Beauty,Soap,1,781.98,10,Net Banking,No,652.48
+ORD-1021,15/01/2025,Mumbai,Electronics,Mouse,1,788.44,15,Cash,No,651.86
+ORD-1144,15/04/2025,Kolhapur,Groceries,Snacks,5,129.97,10,Net Banking,No,645.79
+ORD-1347,10/09/2025,Pune,Groceries,Rice,3,266.59,15,Card,No,644.28
+ORD-1321,22/08/2025,Ratnagiri,Groceries,Tea,2,417.69,0,Net Banking,No,640.52
+ORD-1086,04/03/2025,Mumbai,Beauty,Face Wash,1,454.23,5,Card,Yes,636.09
+ORD-1404,21/10/2025,Mumbai,Beauty,Lotion,1,854.87,0,Net Banking,No,627.61
+ORD-1029,21/01/2025,Kolhapur,Beauty,Shampoo,2,405.83,20,Net Banking,No,621.83
+ORD-1469,08/12/2025,Kolhapur,Clothing,Jeans,1,897.57,20,Net Banking,No,618.86
+ORD-1413,28/10/2025,Mumbai,Beauty,Soap,2,343.02,10,Net Banking,No,618.14
+ORD-1397,16/10/2025,Pune,Groceries,Rice,1,695.54,0,Card,Yes,616.27
+ORD-1157,24/04/2025,Mumbai,Clothing,Jeans,1,653.86,20,UPI,No,612.31
+ORD-1375,30/09/2025,UNKNOWN,Beauty,Soap,1,738.02,0,Net Banking,Yes,598.23
+ORD-1270,16/07/2025,Mumbai,Beauty,Lotion,4,179.73,20,Cash,Yes,588.77
+ORD-1249,30/06/2025,Ratnagiri,Groceries,Tea,1,582.72,20,Card,Yes,588.58
+ORD-1117,26/03/2025,Mumbai,Beauty,Face Wash,2,254.09,5,Card,Yes,587.48
+ORD-1365,23/09/2025,Mumbai,Clothing,Shirt,2,382.41,15,UPI,Yes,584.23
+ORD-1337,03/09/2025,Kolhapur,Groceries,Rice,2,378.9,10,Card,No,565.24
+ORD-1081,28/02/2025,Mumbai,Beauty,Lotion,4,120.39,5,UPI,Yes,561.07
+ORD-1167,02/05/2025,Nashik,Beauty,Face Wash,2,224.51,10,Cash,Yes,560.45
+ORD-1452,25/11/2025,Kolhapur,Clothing,Shirt,3,277.32,20,Net Banking,Yes,560.2
+ORD-1291,31/07/2025,Mumbai,Beauty,Lotion,1,583.48,10,Net Banking,Yes,526.77
+ORD-1124,31/03/2025,Nashik,Groceries,Snacks,1,477.02,0,Cash,Yes,503.65
+ORD-1314,17/08/2025,Mumbai,groceries,Oil,3,202.29,0,UPI,No,498.66
+ORD-1385,08/10/2025,Pune,Beauty,Face Wash,2,282.39,5,UPI,No,497.67
+ORD-1455,28/11/2025,Mumbai,Groceries,Oil,3,196.11,10,Card,Yes,492.86
+ORD-1316,18/08/2025,Mumbai,Beauty,Shampoo,4,141.53,0,Net Banking,No,489.56
+ORD-1232,18/06/2025,Kolhapur,Clothing,T-Shirt,1,600.45,20,Card,No,487.35
+ORD-1164,29/04/2025,Nashik,Beauty,Lotion,2,251.22,10,UPI,No,486.45
+ORD-1106,18/03/2025,Ratnagiri,Clothing,T-Shirt,1,359.57,5,Card,Yes,483.5
+ORD-1495,27/12/2025,Mumbai,Groceries,Snacks,1,650.6,15,Card,Yes,475.53
+ORD-1070,20/02/2025,Mumbai,Beauty,Face Wash,2,240.18,5,Net Banking,No,469.71
+ORD-1185,15/05/2025,Kolhapur,Groceries,Snacks,2,172.41,0,Net Banking,Yes,469.48
+ORD-1359,19/09/2025,Ratnagiri,Groceries,Snacks,2,277.29,0,nan,No,462.79
+ORD-1024,17/01/2025,Mumbai,Groceries,Snacks,1,458.53,0,Card,No,451.13
+ORD-1226,14/06/2025,Ratnagiri,Groceries,Oil,3,180.52,15,Card,No,450.98
+ORD-1038,27/01/2025,Nashik,Groceries,Tea,2,286.34,20,Card,No,442.95
+ORD-1219,09/06/2025,Pune,Beauty,Lotion,5,109.72,10,Cash,Yes,442.34
+ORD-1203,28/05/2025,Nashik,Groceries,Tea,4,96.83,15,Net Banking,Yes,421.56
+ORD-1076,24/02/2025,Nashik,Groceries,Tea,3,118.88,0,Cash,No,418.35
+ORD-1026,19/01/2025,Ratnagiri,Clothing,Jacket,1,565.56,20,Card,Yes,410.24
+ORD-1373,29/09/2025,Ratnagiri,Beauty,Lotion,3,147.91,5,Cash,Yes,404.4
+ORD-1456,28/11/2025,Nashik,Beauty,Face Wash,2,275.98,20,Net Banking,Yes,373.28
+ORD-1451,25/11/2025,Kolhapur,Beauty,Soap,1,359.63,5,UPI,No,357.25
+ORD-1422,04/11/2025,Pune,Groceries,Rice,1,543.62,20,UPI,Yes,346.17
+ORD-1294,02/08/2025,Ratnagiri,Clothing,T-Shirt,1,416.63,20,Card,Yes,345.58
+ORD-1113,23/03/2025,Pune,Groceries,Snacks,2,155.56,10,UPI,Yes,342.72
+ORD-1256,06/07/2025,Pune,Groceries,Tea,1,425.49,20,Cash,Yes,337.14
+ORD-1276,20/07/2025,Nashik,Groceries,Snacks,4,70.2,5,Net Banking,Yes,323.01
+ORD-1075,23/02/2025,Pune,groceries,Snacks,4,86.87,15,UNKNOWN,Yes,312.9
+ORD-1288,29/07/2025,Nashik,Beauty,Shampoo,3,136.99,20,Net Banking,Yes,307.8
+ORD-1466,06/12/2025,Pune,Clothing,Jacket,1,387.93,10,UPI,Yes,304.28
+ORD-1259,08/07/2025,Ratnagiri,Groceries,Snacks,1,468.22,20,Net Banking,No,297.99
+ORD-1433,12/11/2025,Kolhapur,Groceries,Oil,4,67.16,15,upi,Yes,260.96
+ORD-1240,24/06/2025,UNKNOWN,Groceries,Rice,2,94.46,0,Net Banking,Yes,259.02
+ORD-1327,26/08/2025,Nashik,Groceries,Rice,4,104.51,15,Cash,No,257.47
+ORD-1417,31/10/2025,Mumbai,groceries,Snacks,4,85.86,5,Card,No,249.17
+ORD-1072,21/02/2025,Mumbai,Beauty,Face Wash,2,144.1,20,Net Banking,No,242.07
+ORD-1221,10/06/2025,Pune,Beauty,Lotion,1,259.86,5,Card,Yes,221.8
+ORD-1231,17/06/2025,Kolhapur,Groceries,Oil,3,78.8,20,UPI,Yes,195.68
+ORD-1127,02/04/2025,Mumbai,Beauty,Lotion,1,133.06,0,UPI,Yes,192.75
+ORD-1035,25/01/2025,Pune,Beauty,Face Wash,1,227.64,5,card,Yes,179.22
+ORD-1322,23/08/2025,Ratnagiri,Groceries,Snacks,2,128.41,15,UPI,No,177.7
+ORD-1178,10/05/2025,Kolhapur,Groceries,Oil,3,59.98,15,Card,No,169.71
+ORD-1393,13/10/2025,Mumbai,Groceries,Rice,3,84.5,20,Card,Yes,168.19
+ORD-1013,09/01/2025,Nashik,beauty,Soap,1,145.3,5,Card,No,150.35
+ORD-1409,25/10/2025,Kolhapur,Beauty,Lotion,1,193.34,15,Net Banking,Yes,149.56
+ORD-1273,18/07/2025,Mumbai,Beauty,Lotion,1,189.52,15,UPI,Yes,148.53
+ORD-1184,14/05/2025,Mumbai,Groceries,Snacks,1,158.96,20,Cash,No,123.45
+ORD-1479,15/12/2025,Nashik,Groceries,Rice,1,120.47,0,Card,Yes,115.5
+ORD-1234,19/06/2025,Nashik,Groceries,Oil,1,121.09,20,Net Banking,No,109.44

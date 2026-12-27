@@ -29,6 +29,9 @@ This project focuses on analyzing retail sales data to understand business perfo
 - Product-wise Sales
 - Monthly Sales Trends
 - Business Performance Analysis
+  
+<img width="902" height="508" alt="image" src="https://github.com/user-attachments/assets/7e7356a8-9482-4b74-ba85-b6ac180be28b" />
+
 
 ## Key Learnings
 - Data Cleaning and Transformation
